@@ -1,0 +1,51 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# PostgreSQL backups and dumps
+*.dump
+*.backup
+*.sql.gz
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# Power BI temporary/cache files
+*.pbix.autosave
