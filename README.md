@@ -220,8 +220,8 @@ Retail Data Analytics/
 │   ├── 07_PowerBI_Report_Documentation.md
 │   ├── 08_Key_Findings_and_Business_Recommendations.md
 │   ├── 09_Technical_Implementation.md
-│   └── 10_Project_Conclusion.md
-│
+│   ├── 10_Project_Conclusion.md
+│   └── Project Documentation.pdf
 ├── Notebooks/
 │   ├── 01_data_understanding_and_cleaning.ipynb
 │   ├── 02_sales_performance_analysis.ipynb
